@@ -197,3 +197,26 @@ footer small a{color:rgba(251,250,246,.6);margin-right:16px}
   .day .slots{display:grid;gap:8px}.slot{margin:0}
   .planning{padding:28px 20px}
 }
+
+/* Tableau comparatif */
+.compare td:first-child{font-family:var(--display);text-transform:uppercase;font-size:.82rem;letter-spacing:.04em}
+.compare td:last-child{color:var(--black);font-weight:500}
+.compare th:last-child{color:var(--black)}
+.compare tbody tr:hover td{background:#fff}
+
+/* Quiz */
+.quiz{background:var(--paper);border:1px solid #e3ded1;padding:30px 30px 34px;margin:26px 0 10px}
+.quiz-q{padding:0 0 22px;margin-bottom:22px;border-bottom:1px solid #e3ded1}
+.quiz-q:last-of-type{border-bottom:0;margin-bottom:0}
+.quiz-q b{display:block;font-family:var(--display);text-transform:uppercase;font-size:1rem;margin-bottom:12px}
+.quiz-a{display:flex;flex-wrap:wrap;gap:8px}
+.quiz-a button{font:inherit;font-size:.93rem;padding:.65em 1.1em;border:1px solid var(--black);border-radius:999px;background:#fff;color:var(--black);cursor:pointer;text-align:left;transition:background .2s,border-color .2s}
+.quiz-a button:hover{border-color:var(--gold)}
+.quiz-a button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);font-weight:600}
+.quiz-result{background:var(--black);color:var(--white);padding:30px 30px 32px;margin-top:26px}
+.quiz-result span{font-size:.78rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.quiz-result h3{color:var(--yellow);font-size:1.5rem;margin:8px 0 10px}
+.quiz-result p{color:rgba(251,250,246,.8);margin:0 0 20px}
+.quiz-result .actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.quiz-result .restart{font:inherit;background:none;border:0;color:rgba(251,250,246,.7);text-decoration:underline;cursor:pointer}
+@media (max-width:600px){.quiz{padding:24px 18px}.quiz-a button{width:100%}.compare{font-size:.86rem}.compare th,.compare td{padding:11px 7px}.compare td:first-child{font-size:.68rem;letter-spacing:.02em}}
